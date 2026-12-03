@@ -605,20 +605,20 @@
   // tarjeta "Tasas del día" de GoldenLink. Actualízalo aquí cada vez que cambien las tasas.
   // Últimos valores recibidos: 29/09/2026.
   var CURRENCIES = [
-    { code:"MXN",  label:"México",         rate:49.80 }, // actualizado 02/12/2026
-    { code:"USD",  label:"Estados Unidos", rate:935 },   // actualizado 02/12/2026
-    { code:"EUR",  label:"Europa",         rate:1032.30 }, // actualizado 02/12/2026
-    { code:"BRL",  label:"Brasil",         rate:167 }, // actualizado 02/12/2026
-    { code:"PEN",  label:"Perú",           rate:273.60 },   // actualizado 02/12/2026
-    { code:"ARS",  label:"Argentina",      rate:0.558 }, // actualizado 02/12/2026
-    { code:"COP",  label:"Colombia",       rate:3.60 },  // actualizado 02/12/2026
-    { code:"CLP",  label:"Chile",          rate:0.929 },  // actualizado 02/12/2026
+    { code:"MXN",  label:"México",         rate:50.20 }, // actualizado 03/12/2026
+    { code:"USD",  label:"Estados Unidos", rate:946 },   // actualizado 03/12/2026
+    { code:"EUR",  label:"Europa",         rate:1040.30 }, // actualizado 03/12/2026
+    { code:"BRL",  label:"Brasil",         rate:168.80 }, // actualizado 03/12/2026
+    { code:"PEN",  label:"Perú",           rate:276.40 },   // actualizado 03/12/2026
+    { code:"ARS",  label:"Argentina",      rate:0.561 }, // actualizado 03/12/2026
+    { code:"COP",  label:"Colombia",       rate:3.62 },  // actualizado 03/12/2026
+    { code:"CLP",  label:"Chile",          rate:0.939 },  // actualizado 03/12/2026
     { code:"BOB",  label:"Bolivia",        rate:null }, // aún sin tasa comercial — ver isComputable()
-    { code:"ECU",  label:"Ecuador (USD)",  rate:880 },   // confirmado 02/12/2026 (sin cambio, misma tasa que Panamá)
-    { code:"PAN",  label:"Panamá (USD)",   rate:880 },   // confirmado 02/12/2026 (sin cambio, misma tasa que Ecuador)
+    { code:"ECU",  label:"Ecuador (USD)",  rate:890 },   // actualizado 03/12/2026 (misma tasa que Panamá)
+    { code:"PAN",  label:"Panamá (USD)",   rate:890 },   // actualizado 03/12/2026 (misma tasa que Ecuador)
     { code:"VES",  label:"Venezuela (Bs)", rate:1 },
-    { code:"PAYPAL", label:"PayPal",       rate:929.40 }, // actualizado 02/12/2026
-    { code:"USDT", label:"USDT",           rate:935 }     // actualizado 02/12/2026 (igualado a USD)
+    { code:"PAYPAL", label:"PayPal",       rate:936.80 }, // actualizado 03/12/2026
+    { code:"USDT", label:"USDT",           rate:946 }     // actualizado 03/12/2026 (igualado a USD)
   ];
   function byCode(c){ for(var i=0;i<CURRENCIES.length;i++){ if(CURRENCIES[i].code===c) return CURRENCIES[i]; } return CURRENCIES[0]; }
 
@@ -640,8 +640,8 @@
   //    Dólar->Brasil y Dólar->Perú) y actualizar GOOGLE_REF con esos números.
   //    SPECIAL se recalcula solo.
   var GOOGLE_REF = {
-    MXN_USD:  0.05063291, // 1 MXN = ? USD, referencia manual — actualizado 02/12/2026 (Alberto confirmó peso a 19.75)
-    MXN_COP:  176.02445, // 1 MXN = ? COP, referencia manual — actualizado 02/12/2026 (recalculada desde la tasa publicada 155.50, mismo margen 11.66%)
+    MXN_USD:  0.05063291, // 1 MXN = ? USD, referencia manual — confirmado 03/12/2026 (sin cambio, peso 19.75)
+    MXN_COP:  177.72244, // 1 MXN = ? COP, referencia manual — actualizado 03/12/2026 (recalculada desde la tasa publicada 157, mismo margen 11.66%)
     EUR_USD:  1.16144,    // 1 EUR = ? USD, referencia Google — actualizado 05/09/2026 (USDT ≈ USD)
     USDT_USD: 1.00,       // 1 USDT = ? USD, referencia Google — actualizado 05/09/2026 (USDT suele cotizar ~1.00)
     USD_BRL:  5.11015,    // 1 USD = ? BRL, referencia Google — actualizado 05/09/2026 (USDT ≈ USD)
